@@ -8,4 +8,3 @@ if bonus == True:
     salary += random.randint(1, 1000)
 
 print(salary)
-
